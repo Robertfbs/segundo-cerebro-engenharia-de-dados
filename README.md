@@ -218,16 +218,3 @@ segundo-cerebro-engenharia-de-dados/
     ├── resumo-em-audio-engenheiro-de-dados-senior.m4a
     └── slides-blueprint-engenharia-de-dados.pdf
 ```
-
----
-
-## 7. Checklist Final de Validação
-
-* [x] Tema e objetivo descritos em uma frase clara no início do README.
-* [x] Todas as 15 fontes listadas com justificativa de confiabilidade (incluindo curadoria crítica do Deep Research).
-* [x] Diretriz de comportamento documentada na íntegra.
-* [x] Cada resposta documentada no README aponta exatamente de quais fontes veio, acompanhada de prints com as citações abertas.
-* [x] Teste de limite das fontes comprovado (sem alucinação fora da base).
-* [x] Materiais baixados do Estúdio (Mapa Mental PNG, Slides PDF, Guia de Estudos com Quiz/Glossário e Resumo em Áudio) incluídos e validados no repositório.
-* [x] Notebook compartilhado publicamente pelo link e 100% livre de dados pessoais ou materiais com direitos autorais restritos.
-* [x] Nome do repositório legível, em minúsculas e sem acento (`segundo-cerebro-engenharia-de-dados`).
